@@ -1,0 +1,4 @@
+# UFactory xArm Python SDK — https://github.com/xArm-Developer/xArm-Python-SDK
+# The original project vendored the SDK locally and used sys.path.append;
+# installing it via pip is the modern equivalent.
+xArm-Python-SDK>=1.13.8
