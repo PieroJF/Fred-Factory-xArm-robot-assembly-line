@@ -49,6 +49,120 @@ flowchart LR
     PLC --> LIGHTS[Red / green stack lights]
 ```
 
+## Inside the code
+
+**PLC → robot handshake.** The station program refuses to move until the PLC
+raises the robot controller's input CI1 (wired to ladder output `ROBOT %Q0.5`).
+Same pattern gates the inspection sweep on CI2:
+
+```python
+def plcSignal():
+    start_time = time.time()
+    beginFred = 0
+    while beginFred != 1:
+        if arm.get_cgpio_digital(1)[1] == 0:
+            beginFred = 1
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Timestamp: {time.strftime('%Y-%m-%d %H:%M:%S')},",
+          f"Elapsed Time: {elapsed_time:.4f} seconds")
+```
+
+**Every move is instrumented.** One wrapper is the building block of all
+trajectories — joint-space move, blocking, timestamped. That's how the
+per-phase cycle times in [`sample-output/output.txt`](sample-output/output.txt)
+were measured on the real hardware:
+
+```python
+def robotArm(angles, speed=20, mvacc=500):
+    start_time = time.time()
+    arm.set_servo_angle(angle=angles, speed=speed, mvacc=mvacc, wait=True)
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Timestamp: {time.strftime('%Y-%m-%d %H:%M:%S')},",
+          f"Elapsed Time: {elapsed_time:.4f} seconds")
+```
+
+**Robot ↔ camera handshake.** During inspection the robot parks at each of the
+six holder positions and pulses CO2 so the Datalogic camera grabs and evaluates
+the frame while the arm holds still:
+
+```python
+#POSICION 1
+robotArm([72.9, -4.8, -51.8, 2.5, 57.1, 68.4])
+
+arm.set_cgpio_digital(2, 0, delay_sec=0)
+arm.set_cgpio_digital(2, 1, delay_sec=0)   # trigger camera
+arm.set_pause_time(3)                      # hold while it inspects
+arm.set_cgpio_digital(2, 0, delay_sec=0)
+```
+
+**Vision-guided pick — pixels to millimetres.** The camera reports the piece's
+pixel coordinates and rotation over TCP/IP; the robot maps them into its base
+frame with a measured 42 mm / 466 px calibration and compensates the gripper
+angle before descending:
+
+```python
+def move_piece(x_px, y_px, r):
+    x_mm = x_px * (42 / 466)          # px → mm calibration
+    y_mm = y_px * (42 / 466)
+
+    offset_x = 874 * (42/466)         # camera origin → reference pick point
+    offset_y = 379 * (42/466)
+
+    diff_x = x_mm - offset_x
+    diff_y = y_mm - offset_y
+
+    x_new = -449.2 - diff_y           # camera frame → robot base frame
+    y_new = 656.1 + diff_x
+    r_new = 1.9 + r                   # gripper rotation compensation
+
+    arm.set_position(*[x_new, y_new, -26.4, -0.7, 1.3, r_new],
+                     speed=params['speed'], mvacc=params['acc'],
+                     radius=-1.0, wait=True)
+    return x_new, y_new, r_new
+```
+
+## Inside the ladder
+
+Seven networks coordinate the cell. Two examples — the classic start/seal-in
+rung and the sensor rung that hands control to the robot:
+
+```text
+Network 1 — conveyor start, seal-in, stop on part arrival
+
+    "Start"        "SENSOR"                             "CONVEYOR"
+     %M0.1           %I0.7                                 %Q0.0
+──────┤ ├──────┬──────┤/├───────────────────────────────────( )──────
+               │
+   "CONVEYOR"  │
+     %Q0.0     │
+──────┤ ├──────┘
+```
+
+The HMI *Start* button energizes the conveyor; the output's own contact keeps the
+rung alive after the button is released, and the normally-closed photoelectric
+sensor contact breaks it the instant the fixture arrives.
+
+```text
+Network 3 — part detected: red light on, robot cycle starts
+
+    "SENSOR"                                            "LUZROJA"
+     %I0.7                                                %Q0.1
+──────┤ ├──────┬────────────────────────────────────────────( )──────
+               │
+               │                                          "ROBOT"
+               │                                           %Q0.5
+               └────────────────────────────────────────────( )──────
+```
+
+`ROBOT %Q0.5` is wired to the arm's CI1 — the exact input `plcSignal()` polls in
+the Python program above. The remaining networks (inspection order, camera
+pass/fail → stack lights, HMI status lamps with seal-ins) are documented rung by
+rung with the original TIA screenshots in
+[`docs/plc-programming.md`](docs/plc-programming.md).
+
 ## Repository map
 
 | Path | Content |
