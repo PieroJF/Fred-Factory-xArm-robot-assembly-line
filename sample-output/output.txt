@@ -1,0 +1,131 @@
+Timestamp: 2023-12-01 18:06:24, Elapsed Time: 106.5027 seconds
+Safe Position - Timestamp: 2023-12-01 18:06:24, Elapsed Time: 0.4605 seconds
+Pre Pick Position - Timestamp: 2023-12-01 18:06:25, Elapsed Time: 0.9712 seconds
+Timestamp: 2023-12-01 18:06:27, Elapsed Time: 1.8907 seconds
+Timestamp: 2023-12-01 18:06:30, Elapsed Time: 2.7833 seconds
+Timestamp: 2023-12-01 18:06:31, Elapsed Time: 1.2282 seconds
+Timestamp: 2023-12-01 18:06:31, Elapsed Time: 0.4106 seconds
+Safe Position - Timestamp: 2023-12-01 18:06:35, Elapsed Time: 3.5850 seconds
+Timestamp: 2023-12-01 18:06:38, Elapsed Time: 3.4829 seconds
+Timestamp: 2023-12-01 18:06:39, Elapsed Time: 0.5123 seconds
+Timestamp: 2023-12-01 18:06:39, Elapsed Time: 0.3088 seconds
+Timestamp: 2023-12-01 18:06:42, Elapsed Time: 2.8654 seconds
+Timestamp: 2023-12-01 18:06:45, Elapsed Time: 2.8165 seconds
+Timestamp: 2023-12-01 18:06:50, Elapsed Time: 4.9159 seconds
+Timestamp: 2023-12-01 18:06:51, Elapsed Time: 0.7690 seconds
+Timestamp: 2023-12-01 18:06:53, Elapsed Time: 2.6253 seconds
+========Phase 1: 2023-12-01 18:06:53, Elapsed Time: 29.6265 seconds========
+Safe Position - Timestamp: 2023-12-01 18:06:57, Elapsed Time: 3.7864 seconds
+Pre Pick Position - Timestamp: 2023-12-01 18:06:58, Elapsed Time: 0.9798 seconds
+Timestamp: 2023-12-01 18:07:00, Elapsed Time: 2.2489 seconds
+Timestamp: 2023-12-01 18:07:01, Elapsed Time: 0.9219 seconds
+Timestamp: 2023-12-01 18:07:02, Elapsed Time: 0.5636 seconds
+Safe Position - Timestamp: 2023-12-01 18:07:04, Elapsed Time: 2.3043 seconds
+Timestamp: 2023-12-01 18:07:07, Elapsed Time: 3.1210 seconds
+Timestamp: 2023-12-01 18:07:08, Elapsed Time: 1.3324 seconds
+Timestamp: 2023-12-01 18:07:09, Elapsed Time: 0.6759 seconds
+Timestamp: 2023-12-01 18:07:09, Elapsed Time: 0.3089 seconds
+Timestamp: 2023-12-01 18:07:13, Elapsed Time: 3.0744 seconds
+Timestamp: 2023-12-01 18:07:16, Elapsed Time: 3.7431 seconds
+Timestamp: 2023-12-01 18:07:17, Elapsed Time: 1.1894 seconds
+Timestamp: 2023-12-01 18:07:19, Elapsed Time: 1.1783 seconds
+========Phase 2: 2023-12-01 18:07:19, Elapsed Time: 25.4293 seconds========
+Safe Position - Timestamp: 2023-12-01 18:07:24, Elapsed Time: 5.6478 seconds
+Pre Pick Position - Timestamp: 2023-12-01 18:07:25, Elapsed Time: 0.9797 seconds
+Timestamp: 2023-12-01 18:07:34, Elapsed Time: 8.7479 seconds
+Timestamp: 2023-12-01 18:07:35, Elapsed Time: 0.7157 seconds
+Timestamp: 2023-12-01 18:07:35, Elapsed Time: 0.5113 seconds
+Safe Position - Timestamp: 2023-12-01 18:07:45, Elapsed Time: 9.3772 seconds
+Timestamp: 2023-12-01 18:07:48, Elapsed Time: 3.1801 seconds
+Timestamp: 2023-12-01 18:07:49, Elapsed Time: 0.8190 seconds
+Timestamp: 2023-12-01 18:07:49, Elapsed Time: 0.3604 seconds
+Timestamp: 2023-12-01 18:07:50, Elapsed Time: 0.5134 seconds
+Timestamp: 2023-12-01 18:07:52, Elapsed Time: 2.9121 seconds
+Timestamp: 2023-12-01 18:07:56, Elapsed Time: 3.8876 seconds
+Timestamp: 2023-12-01 18:07:57, Elapsed Time: 0.4114 seconds
+Timestamp: 2023-12-01 18:07:57, Elapsed Time: 0.4629 seconds
+Timestamp: 2023-12-01 18:07:58, Elapsed Time: 0.6143 seconds
+========Phase 3: 2023-12-01 18:07:58, Elapsed Time: 39.1438 seconds========
+Safe Position - Timestamp: 2023-12-01 18:08:01, Elapsed Time: 3.5373 seconds
+Pre Pick Position - Timestamp: 2023-12-01 18:08:02, Elapsed Time: 0.9722 seconds
+Timestamp: 2023-12-01 18:08:07, Elapsed Time: 4.7061 seconds
+Timestamp: 2023-12-01 18:08:08, Elapsed Time: 1.1299 seconds
+Timestamp: 2023-12-01 18:08:18, Elapsed Time: 10.3209 seconds
+Timestamp: 2023-12-01 18:08:21, Elapsed Time: 2.0947 seconds
+Timestamp: 2023-12-01 18:08:21, Elapsed Time: 0.4621 seconds
+Timestamp: 2023-12-01 18:08:25, Elapsed Time: 4.4690 seconds
+Timestamp: 2023-12-01 18:08:28, Elapsed Time: 2.3627 seconds
+Timestamp: 2023-12-01 18:08:28, Elapsed Time: 0.3598 seconds
+Timestamp: 2023-12-01 18:08:30, Elapsed Time: 1.2810 seconds
+========Phase 4: 2023-12-01 18:08:30, Elapsed Time: 31.6958 seconds========
+
+******Tiempo total Fase A: 2023-12-01 18:08:30, Elapsed Time: 125.8965 seconds******
+Safe Position - Timestamp: 2023-12-01 18:08:35, Elapsed Time: 5.4807 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:08:39, Elapsed Time: 4.3534 seconds
+Timestamp: 2023-12-01 18:08:40, Elapsed Time: 0.9711 seconds
+Timestamp: 2023-12-01 18:08:41, Elapsed Time: 0.3147 seconds
+Timestamp: 2023-12-01 18:08:41, Elapsed Time: 0.3096 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:08:43, Elapsed Time: 2.3004 seconds
+Timestamp: 2023-12-01 18:08:45, Elapsed Time: 1.5357 seconds
+Timestamp: 2023-12-01 18:08:46, Elapsed Time: 0.9211 seconds
+======== Phase Fixture 1: 2023-12-01 18:08:46, Elapsed Time: 16.1876 seconds ========
+Safe Position - Timestamp: 2023-12-01 18:08:52, Elapsed Time: 6.4430 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:08:56, Elapsed Time: 4.3522 seconds
+Timestamp: 2023-12-01 18:08:57, Elapsed Time: 0.7243 seconds
+Timestamp: 2023-12-01 18:08:58, Elapsed Time: 0.3577 seconds
+Timestamp: 2023-12-01 18:08:58, Elapsed Time: 0.3570 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:09:00, Elapsed Time: 2.0564 seconds
+Timestamp: 2023-12-01 18:09:02, Elapsed Time: 1.5333 seconds
+Timestamp: 2023-12-01 18:09:03, Elapsed Time: 1.0723 seconds
+Safe Position - Timestamp: 2023-12-01 18:09:09, Elapsed Time: 6.5444 seconds
+========Phase Fixture 2: 2023-12-01 18:09:09, Elapsed Time: 23.4429 seconds========
+Safe Position - Timestamp: 2023-12-01 18:09:10, Elapsed Time: 0.4677 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:09:14, Elapsed Time: 4.3514 seconds
+Timestamp: 2023-12-01 18:09:15, Elapsed Time: 1.1256 seconds
+Timestamp: 2023-12-01 18:09:15, Elapsed Time: 0.3107 seconds
+Timestamp: 2023-12-01 18:09:16, Elapsed Time: 0.3086 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:09:18, Elapsed Time: 2.0499 seconds
+Timestamp: 2023-12-01 18:09:22, Elapsed Time: 4.5178 seconds
+Timestamp: 2023-12-01 18:09:23, Elapsed Time: 0.5658 seconds
+Safe Position - Timestamp: 2023-12-01 18:09:32, Elapsed Time: 9.2289 seconds
+========Phase Fixture 3: 2023-12-01 18:09:32, Elapsed Time: 22.9293 seconds========
+Safe Position Fixture - Timestamp: 2023-12-01 18:09:35, Elapsed Time: 2.6071 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:09:37, Elapsed Time: 2.2013 seconds
+Timestamp: 2023-12-01 18:09:38, Elapsed Time: 1.1753 seconds
+Timestamp: 2023-12-01 18:09:38, Elapsed Time: 0.4115 seconds
+Timestamp: 2023-12-01 18:09:39, Elapsed Time: 0.4141 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:09:41, Elapsed Time: 2.4591 seconds
+Timestamp: 2023-12-01 18:09:47, Elapsed Time: 5.6244 seconds
+Timestamp: 2023-12-01 18:09:47, Elapsed Time: 0.5113 seconds
+Timestamp: 2023-12-01 18:09:50, Elapsed Time: 2.8213 seconds
+Safe Position - Timestamp: 2023-12-01 18:09:54, Elapsed Time: 3.4231 seconds
+========Phase Fixture 4: 2023-12-01 18:09:54, Elapsed Time: 21.6508 seconds========
+Safe Position Fixture - Timestamp: 2023-12-01 18:09:56, Elapsed Time: 2.5626 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:09:58, Elapsed Time: 2.2142 seconds
+Timestamp: 2023-12-01 18:09:59, Elapsed Time: 0.8198 seconds
+Timestamp: 2023-12-01 18:10:00, Elapsed Time: 0.3096 seconds
+Timestamp: 2023-12-01 18:10:00, Elapsed Time: 0.3071 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:10:02, Elapsed Time: 2.5568 seconds
+Timestamp: 2023-12-01 18:10:06, Elapsed Time: 3.0915 seconds
+Timestamp: 2023-12-01 18:10:06, Elapsed Time: 0.5644 seconds
+========Phase Fixture 5: 2023-12-01 18:10:06, Elapsed Time: 12.4291 seconds========
+Safe Position Fixture - Timestamp: 2023-12-01 18:10:12, Elapsed Time: 5.5007 seconds
+Fixture Pre Pick Position - Timestamp: 2023-12-01 18:10:14, Elapsed Time: 2.2031 seconds
+Timestamp: 2023-12-01 18:10:15, Elapsed Time: 0.9198 seconds
+Timestamp: 2023-12-01 18:10:15, Elapsed Time: 0.3084 seconds
+Timestamp: 2023-12-01 18:10:15, Elapsed Time: 0.3073 seconds
+Safe Position Fixture - Timestamp: 2023-12-01 18:10:18, Elapsed Time: 2.6131 seconds
+Timestamp: 2023-12-01 18:10:21, Elapsed Time: 3.0708 seconds
+Timestamp: 2023-12-01 18:10:22, Elapsed Time: 0.5644 seconds
+Safe Position - Timestamp: 2023-12-01 18:10:28, Elapsed Time: 6.5560 seconds
+========Phase Fixture 6: 2023-12-01 18:10:28, Elapsed Time: 22.0455 seconds========
+
+******Tiempo total: 2023-12-01 18:10:28, Elapsed Time: 118.6852 seconds******
+Timestamp: 2023-12-01 18:12:38, Elapsed Time: 3.4810 seconds
+Timestamp: 2023-12-01 18:12:43, Elapsed Time: 4.6514 seconds
+Timestamp: 2023-12-01 18:12:48, Elapsed Time: 4.4876 seconds
+Timestamp: 2023-12-01 18:12:52, Elapsed Time: 4.4393 seconds
+Timestamp: 2023-12-01 18:12:57, Elapsed Time: 4.6040 seconds
+Timestamp: 2023-12-01 18:13:00, Elapsed Time: 3.8265 seconds
+Timestamp: 2023-12-01 18:13:00, Elapsed Time: 152.2334 seconds
+Tiempo total: 2023-12-01 18:13:00, Elapsed Time: 503.3178 seconds

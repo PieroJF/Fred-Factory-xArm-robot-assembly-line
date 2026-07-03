@@ -1,4 +1,5 @@
 __pycache__/
 *.pyc
-output.txt
+/output.txt
+/src/output.txt
 docs/superpowers/
